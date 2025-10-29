@@ -1,0 +1,32 @@
+# Bone Fracture Detection Dataset Configuration
+# Dataset Citation:
+# Bone Fracture Detection - Computer Vision Project
+# DOI: 10.13140/RG.2.2.14400.34569
+# ResearchGate: https://www.researchgate.net/publication/382268240_Bone_Fracture_Detection_Computer_Vision_Project
+
+# Dataset paths
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 7
+
+# Class names (based on existing dataset)
+names: 
+  0: 'elbow positive'
+  1: 'fingers positive'
+  2: 'forearm fracture'
+  3: 'humerus fracture'
+  4: 'humerus'
+  5: 'shoulder fracture'
+  6: 'wrist positive'
+
+# Dataset metadata
+roboflow:
+  workspace: veda
+  project: bone-fracture-detection-daoon
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/veda/bone-fracture-detection-daoon/dataset/4
